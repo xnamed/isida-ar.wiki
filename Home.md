@@ -1,1 +1,17 @@
-Welcome to the isida-wiki-ar wiki!
+<div dir="rtl">
+
+# بوت آيسيدا لغرف الدردشة
+![](http://isida.dsy.name/wiki/_media/ru:isida-logo-new.png)
+
+### كيفية التثبيت؟
+كيفية التثبيت وحول المشاكل والأخطاء المحتملة اقرأ [هنا](Installation.md)
+
+### التعليمات
+راجع الإجابات على الأسئلة الشائعة [هنا](FAQ.md).
+
+### أوامر البوت
+يمكن العثور على وصف موجز لجميع الأوامر [هنا](short_commands.md). يوجد أيضًا [وصف تفصيلي](commands.md) لبعض الأوامر الأكثر تعقيدًا.
+
+------
+
+باستثناء ما هو مذكور خلاف ذلك ، محتوى هذا الويكي مرخص بموجب الترخيص التالي: [GNU Free Documentation License 1.3](http://www.gnu.org/licenses/fdl-1.3.html)
