@@ -143,7 +143,7 @@ psql -U isidabot isidabot -f pgsql_remove_duplicates.schema
 ```
 </a>
 
-**هام!** إذا كنت تحصل على خطأ في المصادقة عند محاولة الاتصال بـ CheckgreSQL راجع صفحة [التعليمات](FAQ.md)
+**هام!** إذا كنت تحصل على خطأ في المصادقة عند محاولة الاتصال بـ CheckgreSQL راجع صفحة [التعليمات](FAQ)
 
 ### الإجراءات لـ SQLite3:
 <a dir="ltr">
